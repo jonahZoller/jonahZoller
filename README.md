@@ -1,4 +1,4 @@
-# Hello, I'm Jonah Zoller 👋
+# Hello, I'm Jonah Zoller
 
 I'm a Computer Science student at **Murray State University** working to get my Computer Science Bachelors with a minor in Cybersecurity.
 
