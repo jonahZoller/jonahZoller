@@ -2,19 +2,20 @@
 
 I'm a Computer Science student at **Murray State University** working to get my Computer Science Bachelors with a minor in Cybersecurity.
 
-- 🔭 **Currently working on:** [Your current project or coursework, e.g., a full-stack web app / data structures project]
-- 🌱 **Currently learning:** [Technologies you're exploring, e.g., React, Node.js, or C++ memory management]
-- 💼 **Looking for:** 
+- 🔭 **Currently working on:** Class projects (such as a Client and Freelancer Tkinter application)
+- 🌱 **Currently learning:** SQL, Python
+- 💼 **Looking for:** Projects to work on
 - 🚣 **Outside of coding:** Competing on the water with Murray State Rowing
 
 ---
 
-### 🛠️ Tech Stack
+### Skills
 
 **Languages:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+|[SQL](https://img.shields.io/badge/SQL-F7DF1E?style=for-the-badge&logo=SQL&logoColor=black)
 
 **Tools & Platforms:**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -23,7 +24,7 @@ I'm a Computer Science student at **Murray State University** working to get my 
 
 ---
 
-### 📫 Connect With Me
+### Where you can find me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonah-zoller/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonahzoller@gmail.com)
