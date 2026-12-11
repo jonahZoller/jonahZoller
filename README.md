@@ -15,7 +15,7 @@ I'm a Computer Science student at **Murray State University** working to get my 
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/technologies/downloads/)
-[![Angular](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev/)
+[![Angular](https://img.shields.io/badge/Angular-E34F26?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev/)
 [![SQL](https://img.shields.io/badge/SQL-F7DF1E?style=for-the-badge&logo=sql&logoColor=black)](https://www.sqlite.org/)
 
 **Tools & Platforms:**
